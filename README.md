@@ -2,7 +2,7 @@
 
 挂着 64 只麻薯青蛙的 3D 空间装置页 — single-file three.js installation。
 
-在线浏览：**https://chong1113.github.io/mochi-tree/**
+在线浏览：**https://qiu0sama.github.io/nailong-christmas-tree/**
 
 ![预览](docs/preview.png)
 
